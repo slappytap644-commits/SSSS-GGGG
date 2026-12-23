@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art gallery ibr</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header class="header">
+       <div class="header__container">
+           <nav class="header__nav">
+               <img src="images/logo.svg" alt="">
+               <ul class="header__list">
+                  <li class="header__list-item">
+                <a class="header__list-link active"  href="">Exhibits</a>
+                  </li>
+                  <li class="header__list-item">
+                <a class="header__list-link" href="">Events</a>
+                  </li>
+                  <li class="header__list-item">
+                <a class="header__list-link" href="">Visit</a>
+                  </li>
+                  <li class="header__list-item">
+                <a class="header__list-link" href="">membership</a>
+                </li>
+                </ul>
+                <a class="header__button" href="images/search.svg"></a>
+<div class="header__actions">
+
+    <div class="search">
+        <input type="checkbox" id="search-toggle">
+
+        <label for="search-toggle" class="icon-btn search-btn">
+            <svg viewBox="0 0 24 24">
+                <circle cx="10.5" cy="10.5" r="7"></circle>
+                <path d="M16 16L22 22"></path>
+            </svg>
+        </label>
+
+        <form class="search-form" action="/search" method="GET">
+            <input type="search" name="q" placeholder="Search...">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+    <a href="/cart" class="icon-btn cart-btn">
+        <svg viewBox="0 0 24 24">
+            <path d="M2 3h2l3 14h12l3-10H5"></path>
+            <circle cx="9" cy="21" r="1.5"></circle>
+            <circle cx="18" cy="21" r="1.5"></circle>
+        </svg>
+    </a>
+</div>         
+           </nav>
+       </div>
+  </header>
+  <main>
+<section class="hero">
+  <div class="hero__container">
+    <div class="hero__content">
+      <h1 class="hero__title">The Birth of Venus</h1>
+
+      <p class="hero__desc">
+        A modern reimagining of Sandro Botticelli's iconic painting,
+        featuring a diverse cast of models and a lush, tropical
+        setting. This exhibit explores the intersection of female
+        beauty ideals, art history, and contemporary culture.
+      </p>
+
+      <a href="#" class="hero__button">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION SECTION -->
+<section class="collection">
+    <div class="collection__container">
+
+        <h2 class="collection__title">
+            Explore Our Collection
+        </h2>
+
+        <p class="collection__description">
+            From ancient Greek sculptures to cutting-edge multimedia installations,
+            our gallery showcases a wide range of artistic styles and movements.
+        </p>
+
+        <a href="#" class="collection__button">
+            View All
+        </a>
+
+        <div class="collection__grid">
+
+            <div class="collection__item">
+                <img src="images/classical.svg" alt="Classical Collection">
+                <p>Classical Collection</p>
+            </div>
+
+            <div class="collection__item">
+                <img src="images/contemporary.svg" alt="Contemporary Art">
+                <p>Contemporary Art</p>
+            </div>
+
+            <div class="collection__item">
+                <img src="images/featured.svg" alt="Featured Exhibit">
+                <p>Featured Exhibit</p>
+            </div>
+
+        </div>
+
+        <!-- MEMBERSHIP -->
+        <div class="membership">
+            <div class="membership__text">
+                <h3>Become a Member</h3>
+                <p>
+                    Join our community of art enthusiasts and enjoy exclusive benefits,
+                    including free admission, members-only events, and discounts
+                    at our gift shop and cafe.
+                </p>
+            </div>
+
+            <a href="#" class="membership__button">
+                Join Now
+            </a>
+        </div>
+    </div>
+</section>
+<section class="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="events-container">
+
+        <div class="event-card">
+            <img src="images/lecture.png" alt="Lecture">
+            <h3>Art History Lecture Series</h3>
+            <p>Every Thursday, 6:00 PM - 7:30 PM</p>
+        </div>
+
+        <div class="event-card">
+            <img src="images/showcase.png" alt="Showcase">
+            <h3>Student Portfolio Showcase</h3>
+            <p>Friday, May 13th, 4:00 PM - 6:00 PM</p>
+        </div>
+
+    </div>
+</section>
+    </div>
+</section>
+<footer class="footer">
+  <div class="visitor-info">
+    <h3>Visitor Information</h3>
+
+    <div class="info-row">
+      <span>Hours</span>
+      <p>Tuesday - Sunday, 10:00 AM - 6:00 PM</p>
+    </div>
+
+    <div class="info-row">
+      <span>Admission</span>
+      <p>General: $15, Senior (65+): $12, Student: $10, Children under 12: Free</p>
+    </div>
+
+    <div class="info-row">
+      <span>Location</span>
+      <p>123 Main Street, Springfield, IL</p>
+    </div>
+
+    <div class="info-row">
+      <span>Parking</span>
+      <p>Free street parking is available in the surrounding area.</p>
+    </div>
+  </div>
+
+  <nav class="footer-nav">
+    <a href="#">About Us</a>
+    <a href="#">Exhibits</a>
+    <a href="#">Events</a>
+    <a href="#">Visit</a>
+    <a href="#">Membership</a>
+  </nav>
+
+  <div class="social-links">
+    <a href="#" aria-label="Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="#" aria-label="Twitter">
+      <i class="fa-brands fa-twitter"></i>
+    </a>
+    <a href="#" aria-label="Facebook">
+      <i class="fa-brands fa-facebook"></i>
+    </a>
+  </div>
+</footer>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </main>
+</body>
+</html>
